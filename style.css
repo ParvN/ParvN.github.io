@@ -89,3 +89,24 @@ footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wr
 .course .kv { margin-top: .2rem; }
 h3 { font-size: 16px; margin: 1.6rem 0 .2rem; }
 .panel > h3.first { margin-top: .6rem; }
+
+/* ---- Prussian blue accent ---- */
+:root { --prussian: #003153; --link: #0a4a7a; }
+a { color: var(--link); }
+a:hover, a:focus { color: var(--prussian); text-decoration: underline; text-underline-offset: 3px; }
+.tabs a.on { border-bottom-color: var(--prussian); }
+.tabs a:hover { color: var(--prussian); }
+
+/* ---- Figure frames ---- */
+.thumb { border: 1px solid #d9e0e7; border-radius: 6px; padding: 6px; background: #fff;
+         box-shadow: 0 1px 2px rgba(0, 49, 83, .06), 0 2px 8px rgba(0, 49, 83, .06);
+         transition: transform .2s ease, box-shadow .2s ease; }
+.paper:hover .thumb { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(0, 49, 83, .14); }
+
+/* ---- Link buttons (outlined pills) ---- */
+.links { display: flex; flex-wrap: wrap; gap: .6rem .75rem; margin-top: 1rem; }
+.links a { display: inline-flex; align-items: center; gap: .5rem; padding: .36rem .95rem;
+           border: 1px solid #c8d4df; border-radius: 999px; font-size: 13.5px; color: var(--link);
+           text-decoration: none; transition: background .2s, color .2s, border-color .2s; }
+.links a i { font-size: 14px; }
+.links a:hover, .links a:focus { background: var(--prussian); border-color: var(--prussian); color: #fff; text-decoration: none; }
