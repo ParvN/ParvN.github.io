@@ -1,0 +1,5 @@
+# Private files: never commit or publish
+private-docs/
+
+# macOS clutter
+.DS_Store
