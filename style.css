@@ -7,7 +7,7 @@ a:hover, a:focus { color: #f09228; }
 .page { max-width: 820px; margin: 0 auto; padding: 1.6rem 1rem 2rem; }
 
 /* Intro */
-.intro { display: grid; grid-template-columns: 1fr 190px; gap: 1.8rem; align-items: center; }
+.intro { display: grid; grid-template-columns: 1fr 190px; gap: 2.2rem; align-items: start; }
 .name { font-size: 30px; font-weight: 400; margin-bottom: .6rem; }
 .intro p { margin-bottom: .6rem; }
 .intro img { width: 190px; height: 190px; object-fit: cover; object-position: center; border-radius: 50%; display: block; }
@@ -25,7 +25,8 @@ a:hover, a:focus { color: #f09228; }
 .hl-text { background: #ffffd0; }
 
 /* Papers */
-.paper { display: grid; grid-template-columns: 170px 1fr; gap: 18px; align-items: center; padding: 10px 8px; border-radius: 4px; }
+.paper { display: grid; grid-template-columns: 170px 1fr; gap: 20px; align-items: start; padding: 12px 0; border-bottom: 1px solid #eee; }
+.paper:last-child { border-bottom: 0; }
 .paper.hl { background: #ffffd0; }
 .thumb { width: 170px; height: 125px; display: block; border-radius: 3px; object-fit: contain; background: #fff; border: 1px solid #eee; padding: 3px; }
 .papertitle { font-weight: 700; font-size: 15px; }
@@ -83,3 +84,8 @@ footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wr
   .course { grid-template-columns: 1fr; gap: .3rem; }
   .cd { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: .3rem .8rem; }
 }
+
+.intro img { margin-top: 3.4rem; }
+.course .kv { margin-top: .2rem; }
+h3 { font-size: 16px; margin: 1.6rem 0 .2rem; }
+.panel > h3.first { margin-top: .6rem; }
